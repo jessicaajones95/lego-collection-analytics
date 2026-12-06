@@ -1,0 +1,18 @@
+# --- Secrets ---
+.env
+
+# --- Virtual environment ---
+/.venv
+
+# --- Raw data ---
+data/raw/*
+!data/raw/.gitkeep
+
+# --- Mac ---
+.DS_Store
+
+# --- Python ---
+__pycache__/
+
+# --- Editor ---
+.vscode/
